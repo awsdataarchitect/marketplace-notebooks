@@ -1,6 +1,6 @@
 # AWS Marketplace ML Model Notebooks
 
-Sample notebooks for 58 SageMaker ML models available on [AWS Marketplace](https://aws.amazon.com/marketplace/search/results?CREATOR=4bf1a800-d6fc-4c1f-8e88-76ef2dbfb77c&FULFILLMENT_OPTION_TYPE=SAGEMAKER_MODEL&filters=CREATOR%2CFULFILLMENT_OPTION_TYPE). All models run on `ml.m5.xlarge` (CPU, no GPU required).
+Sample notebooks for 70 SageMaker ML models available on [AWS Marketplace](https://aws.amazon.com/marketplace/search/results?CREATOR=4bf1a800-d6fc-4c1f-8e88-76ef2dbfb77c&FULFILLMENT_OPTION_TYPE=SAGEMAKER_MODEL&filters=CREATOR%2CFULFILLMENT_OPTION_TYPE). All models run on `ml.m5.xlarge` (CPU, no GPU required).
 
 ## Models
 
@@ -75,6 +75,14 @@ Compact models that run on small, low-cost instances (`ml.t2.medium` real-time, 
 | [BERT-small PII Detector](notebooks/bert-small-pii-detection.ipynb) | Token Classification (PII) | gravitee-io/bert-small-pii-detection | 114.1MB | Being published; link added after AWS indexes it |
 | [OpenMed PII Detector](notebooks/openmed-pii-clinical-small-detection.ipynb) | Token Classification (PII) | OpenMed/OpenMed-PII-ClinicalE5-Small-33M-v1 | 133.0MB | Being published; link added after AWS indexes it |
 | [OpenMed Gene NER 33M](notebooks/openmed-ner-genome-33m.ipynb) | Token Classification (NER) | OpenMed/OpenMed-NER-GenomeDetect-ElectraMed-33M | 66.4MB | Being published; link added after AWS indexes it |
+| [OpenMed Drug NER 33M](notebooks/openmed-ner-pharma-33m.ipynb) | Token Classification (NER) | OpenMed/OpenMed-NER-PharmaDetect-ElectraMed-33M | 66.4MB | Being published; link added after AWS indexes it |
+| [OpenMed Disease NER 33M (NCBI)](notebooks/openmed-ner-pathology-33m.ipynb) | Token Classification (NER) | OpenMed/OpenMed-NER-PathologyDetect-ElectraMed-33M | 66.4MB | Being published; link added after AWS indexes it |
+| [OpenMed Anatomy NER 33M](notebooks/openmed-ner-anatomy-33m.ipynb) | Token Classification (NER) | OpenMed/OpenMed-NER-AnatomyDetect-ElectraMed-33M | 66.4MB | Being published; link added after AWS indexes it |
+| [OpenMed Species NER 33M](notebooks/openmed-ner-organism-33m.ipynb) | Token Classification (NER) | OpenMed/OpenMed-NER-OrganismDetect-ElectraMed-33M | 66.4MB | Being published; link added after AWS indexes it |
+| [RuBERT-tiny Toxicity](notebooks/rubert-tiny-toxicity.ipynb) | Text Classification | cointegrated/rubert-tiny-toxicity | 47.2MB | Being published; link added after AWS indexes it |
+| [MiniLM SQuAD2 QA](notebooks/minilm-squad2-extractive-qa.ipynb) | Question Answering | deepset/minilm-uncased-squad2 | 133.5MB | Being published; link added after AWS indexes it |
+| [MobileBERT SQuAD2 QA](notebooks/mobilebert-squad2-extractive-qa.ipynb) | Question Answering | csarron/mobilebert-uncased-squad-v2 | 98.5MB | Being published; link added after AWS indexes it |
+| [BERT-medium SQuAD2 QA](notebooks/bert-medium-squad2-distilled-qa.ipynb) | Question Answering | deepset/bert-medium-squad2-distilled | 164.5MB | Being published; link added after AWS indexes it |
 
 ## Usage
 
