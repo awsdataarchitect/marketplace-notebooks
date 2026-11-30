@@ -1,6 +1,6 @@
 # AWS Marketplace ML Model Notebooks
 
-Sample notebooks for 70 SageMaker ML models available on [AWS Marketplace](https://aws.amazon.com/marketplace/search/results?CREATOR=4bf1a800-d6fc-4c1f-8e88-76ef2dbfb77c&FULFILLMENT_OPTION_TYPE=SAGEMAKER_MODEL&filters=CREATOR%2CFULFILLMENT_OPTION_TYPE). All models run on `ml.m5.xlarge` (CPU, no GPU required).
+Sample notebooks for 80 SageMaker ML models available on [AWS Marketplace](https://aws.amazon.com/marketplace/search/results?CREATOR=4bf1a800-d6fc-4c1f-8e88-76ef2dbfb77c&FULFILLMENT_OPTION_TYPE=SAGEMAKER_MODEL&filters=CREATOR%2CFULFILLMENT_OPTION_TYPE). All models run on `ml.m5.xlarge` (CPU, no GPU required).
 
 ## Models
 
@@ -83,6 +83,16 @@ Compact models that run on small, low-cost instances (`ml.t2.medium` real-time, 
 | [MiniLM SQuAD2 QA](notebooks/minilm-squad2-extractive-qa.ipynb) | Question Answering | deepset/minilm-uncased-squad2 | 133.5MB | Being published; link added after AWS indexes it |
 | [MobileBERT SQuAD2 QA](notebooks/mobilebert-squad2-extractive-qa.ipynb) | Question Answering | csarron/mobilebert-uncased-squad-v2 | 98.5MB | Being published; link added after AWS indexes it |
 | [BERT-medium SQuAD2 QA](notebooks/bert-medium-squad2-distilled-qa.ipynb) | Question Answering | deepset/bert-medium-squad2-distilled | 164.5MB | Being published; link added after AWS indexes it |
+| [OpenMed DNA RNA NER 33M](notebooks/openmed-ner-dna-33m.ipynb) | Token Classification (NER) | OpenMed/OpenMed-NER-DNADetect-ElectraMed-33M | 66.5MB | Being published; link added after AWS indexes it |
+| [OpenMed Disease NER 66M (BC5CDR)](notebooks/openmed-ner-disease-66m.ipynb) | Token Classification (NER) | OpenMed/OpenMed-NER-DiseaseDetect-TinyMed-66M | 132.7MB | Being published; link added after AWS indexes it |
+| [OpenMed Oncology NER 65M](notebooks/openmed-ner-oncology-65m.ipynb) | Token Classification (NER) | OpenMed/OpenMed-NER-OncologyDetect-TinyMed-65M | 130.4MB | Being published; link added after AWS indexes it |
+| [Arctic-embed-xs](notebooks/arctic-embed-xs-embeddings.ipynb) | Text Embeddings | Snowflake/snowflake-arctic-embed-xs | 90.3MB | Being published; link added after AWS indexes it |
+| [MS MARCO TinyBERT-L4](notebooks/ms-marco-tinybert-l4-reranker.ipynb) | Reranking | cross-encoder/ms-marco-TinyBERT-L4 | 57.4MB | Being published; link added after AWS indexes it |
+| [all-MiniLM-L12 (v1)](notebooks/all-minilm-l12-v1-embeddings.ipynb) | Text Embeddings | sentence-transformers/all-MiniLM-L12-v1 | 133.5MB | Being published; link added after AWS indexes it |
+| [DistilBERT NER (CoNLL-2003)](notebooks/distilbert-ner-conll03.ipynb) | Token Classification (NER) | dslim/distilbert-NER | 260.8MB | Being published; link added after AWS indexes it |
+| [all-DistilRoBERTa (v1)](notebooks/all-distilroberta-v1-embeddings.ipynb) | Text Embeddings | sentence-transformers/all-distilroberta-v1 | 328.5MB | Being published; link added after AWS indexes it |
+| [MS MARCO DistilBERT (dot-v5)](notebooks/msmarco-distilbert-dot-v5-embeddings.ipynb) | Text Embeddings | sentence-transformers/msmarco-distilbert-dot-v5 | 265.5MB | Being published; link added after AWS indexes it |
+| [TinyRoBERTa SQuAD2 QA](notebooks/tinyroberta-squad2-qa.ipynb) | Question Answering | deepset/tinyroberta-squad2 | 326.1MB | Being published; link added after AWS indexes it |
 
 ## Usage
 
