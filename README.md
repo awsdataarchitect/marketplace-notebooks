@@ -1,6 +1,6 @@
 # AWS Marketplace ML Model Notebooks
 
-Sample notebooks for 79 SageMaker ML models available on [AWS Marketplace](https://aws.amazon.com/marketplace/search/results?CREATOR=4bf1a800-d6fc-4c1f-8e88-76ef2dbfb77c&FULFILLMENT_OPTION_TYPE=SAGEMAKER_MODEL&filters=CREATOR%2CFULFILLMENT_OPTION_TYPE). All models run on `ml.m5.xlarge` (CPU, no GPU required).
+Sample notebooks for 82 SageMaker ML models available on [AWS Marketplace](https://aws.amazon.com/marketplace/search/results?CREATOR=4bf1a800-d6fc-4c1f-8e88-76ef2dbfb77c&FULFILLMENT_OPTION_TYPE=SAGEMAKER_MODEL&filters=CREATOR%2CFULFILLMENT_OPTION_TYPE). All models run on `ml.m5.xlarge` (CPU, no GPU required).
 
 ## Models
 
@@ -92,6 +92,9 @@ Compact models that run on small, low-cost instances (`ml.t2.medium` real-time, 
 | [all-DistilRoBERTa (v1)](notebooks/all-distilroberta-v1-embeddings.ipynb) | Text Embeddings | sentence-transformers/all-distilroberta-v1 | 328.5MB | Being published; link added after AWS indexes it |
 | [MS MARCO DistilBERT (dot-v5)](notebooks/msmarco-distilbert-dot-v5-embeddings.ipynb) | Text Embeddings | sentence-transformers/msmarco-distilbert-dot-v5 | 265.5MB | Being published; link added after AWS indexes it |
 | [TinyRoBERTa SQuAD2 QA](notebooks/tinyroberta-squad2-qa.ipynb) | Question Answering | deepset/tinyroberta-squad2 | 326.1MB | Being published; link added after AWS indexes it |
+| [gte-base](notebooks/gte-base-embeddings.ipynb) | Text Embeddings | thenlper/gte-base | 219.0MB | Being published; link added after AWS indexes it |
+| [E5-base-v2](notebooks/e5-base-v2-embeddings.ipynb) | Text Embeddings | intfloat/e5-base-v2 | 438.0MB | Being published; link added after AWS indexes it |
+| [MS MARCO TinyBERT-L6](notebooks/ms-marco-tinybert-l6-reranker.ipynb) | Reranking | cross-encoder/ms-marco-TinyBERT-L-6 | 267.8MB | Being published; link added after AWS indexes it |
 
 ## Usage
 
