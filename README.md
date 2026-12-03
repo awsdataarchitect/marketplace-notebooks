@@ -1,6 +1,6 @@
 # AWS Marketplace ML Model Notebooks
 
-Sample notebooks for 82 SageMaker ML models available on [AWS Marketplace](https://aws.amazon.com/marketplace/search/results?CREATOR=4bf1a800-d6fc-4c1f-8e88-76ef2dbfb77c&FULFILLMENT_OPTION_TYPE=SAGEMAKER_MODEL&filters=CREATOR%2CFULFILLMENT_OPTION_TYPE). All models run on `ml.m5.xlarge` (CPU, no GPU required).
+Sample notebooks for 83 SageMaker ML models and algorithms available on [AWS Marketplace](https://aws.amazon.com/marketplace/search/results?CREATOR=4bf1a800-d6fc-4c1f-8e88-76ef2dbfb77c&FULFILLMENT_OPTION_TYPE=SAGEMAKER_MODEL&filters=CREATOR%2CFULFILLMENT_OPTION_TYPE). Model packages run on `ml.m5.xlarge` (CPU, no GPU required); algorithm products use the instance type specified in their notebook.
 
 ## Models
 
@@ -96,6 +96,14 @@ Compact models that run on small, low-cost instances (`ml.t2.medium` real-time, 
 | [E5-base-v2](notebooks/e5-base-v2-embeddings.ipynb) | Text Embeddings | intfloat/e5-base-v2 | 438.0MB | Being published; link added after AWS indexes it |
 | [MS MARCO TinyBERT-L6](notebooks/ms-marco-tinybert-l6-reranker.ipynb) | Reranking | cross-encoder/ms-marco-TinyBERT-L-6 | 267.8MB | Being published; link added after AWS indexes it |
 
+## Algorithms
+
+SageMaker algorithm products: you supply training data and the algorithm trains a model in your account.
+
+| Notebook | Task | Description | AWS Marketplace |
+|---|---|---|---|
+| [Dish Review Aspect Sentiment Trainer](notebooks/dish-aspect-sentiment-trainer.ipynb) | Aspect Sentiment Training | Train a dish-level review analyzer on your own reviews (CSV/JSONL). Scores taste, portion, price, service, freshness and presentation per dish. ml.m5.large, CPU only. | [View in AWS Marketplace](https://aws.amazon.com/marketplace/pp/prodview-c9qzjfn7qc0y9tpbrph9nlet2) |
+
 ## Usage
 
 1. Open the model's AWS Marketplace listing from the table above, or browse all models in [AWS Marketplace](https://aws.amazon.com/marketplace/search/results?CREATOR=4bf1a800-d6fc-4c1f-8e88-76ef2dbfb77c&FULFILLMENT_OPTION_TYPE=SAGEMAKER_MODEL&filters=CREATOR%2CFULFILLMENT_OPTION_TYPE)
@@ -103,7 +111,7 @@ Compact models that run on small, low-cost instances (`ml.t2.medium` real-time, 
 3. Replace the placeholder with the model package ARN shown on the product's launch page for your Region
 4. Run all cells
 
-The models in the first table run on `ml.m5.xlarge` (CPU); the small models list their own instance types above. No GPU required.
+The models in the first table run on `ml.m5.xlarge` (CPU); the small models and algorithm products list their own instance types. No GPU required.
 
 ## License
 
